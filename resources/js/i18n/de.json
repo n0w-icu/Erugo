@@ -10,14 +10,14 @@
   "Password Reset": "Passwort zurücksetzen",
   "Powered by": "Powered by",
   "Processing uploaded files": "Verarbeitung hochgeladener Dateien",
-  "Reverse Share": "Umgekehrte Aufteilung",
-  "Reverse Share Invite": "Reverse Share Invite",
+  "Reverse Share": "Umgekehrte Freigabe",
+  "Reverse Share Invite": "Einladung zur umgekehrten Freigabe",
   "Share Created": "Teilen Erstellt",
   "Share Deleted Warning": "Gelöschte Warnung teilen",
-  "Share Deletion Warning": "Warnung vor der Löschung von Aktien",
+  "Share Deletion Warning": "Warnung vor der Löschung von Freigaben",
   "Share Downloaded": "Heruntergeladene Freigabe",
   "Share Expired Warning": "Anteil Abgelaufene Warnung",
-  "Share Expiry Warning": "Warnung vor dem Verfall von Aktien",
+  "Share Expiry Warning": "Warnung vor dem Verfall von Freigaben",
   "Share Name": "Name der Freigabe",
   "Share URL": "URL teilen",
   "We'll provide you with a link instead": {
@@ -413,7 +413,7 @@
   },
   "processing_uploaded_files": "Verarbeitung hochgeladener Dateien",
   "reverse_invite_send": {
-    "error": "Reverse Share-Einladung kann nicht gesendet werden",
+    "error": "Reverse Freigabe-Einladung kann nicht gesendet werden",
     "success": "Einladung zur umgekehrten Freigabe gesendet!"
   },
   "settings": {
@@ -456,7 +456,7 @@
     "allShares": {
       "allUsers": "Alle Benutzer",
       "filterByUser": "Filter nach Benutzer",
-      "noShares": "Es gibt keine Aktien zu zeigen",
+      "noShares": "Es gibt keine Freigaben zu zeigen",
       "owner": "Eigentümer"
     },
     "authProvidersSavedSuccessfully": "Auth-Provider erfolgreich gespeichert",
@@ -548,7 +548,7 @@
     "close": "Schließen",
     "confirm": {
       "pruneExpiredShares": "Sind Sie sicher, dass Sie Ihre abgelaufenen geteilten Dateien löschen wollen? Dies kann nicht rückgängig gemacht werden.",
-      "requestDeletion": "Are you sure you want to request deletion of this share? The share link will stop working immediately."
+      "requestDeletion": "Sind Sie sicher, dass Sie diese Freiagbe löschen wollen? Die Freigabe wird sofort nicht mehr erreichbar sein."
     },
     "description": {
       "about": "Informationen über Ihre Erugo-Installation",
@@ -590,8 +590,8 @@
       "pruneExpiredShares": "Abgelaufene geteilte Dateien konnten nicht zur Löschung eingeplant werden!",
       "shareExpired": "Geteilte Dateien konnten nicht auf \"abgelaufen\" gesetzt werden",
       "shareExtended": "Geteilte Dateien konnten nicht auf \"verlängern\" gesetzt werden",
-      "requestDeletion": "Failed to request share deletion",
-      "undoDeletion": "Failed to undo share deletion request"
+      "requestDeletion": "Die Anfrage der Freigabe-Löschung konnte nicht gestellt werden",
+      "undoDeletion": "Fehler beim rückgängig Machen der Löschanfrage der Freigabe"
     },
     "help": {
       "auth_provider": {
@@ -610,15 +610,15 @@
     "noShares": "Sie haben keine geteilten Dateien. Warum nicht eine anlegen?",
     "pendingDeletion": {
       "title": "Löschung ausstehend",
-      "description": "Für die folgenden Shares wurde eine Löschung beantragt. Sie können dies rückgängig machen, bevor sie dauerhaft entfernt werden.",
+      "description": "Für die folgenden Freigaben wurde eine Löschung beantragt. Sie können dies rückgängig machen, bevor sie dauerhaft entfernt werden.",
       "requestedOn": "Beantragt am",
       "deleteAll": "Alle dauerhaft löschen",
-      "confirmPrompt": "Geben Sie DELETE (Großbuchstaben) ein, um alle ausstehenden Shares und ihre Dateien dauerhaft zu entfernen. Dies kann nicht rückgängig gemacht werden.",
+      "confirmPrompt": "Geben Sie DELETE (Großbuchstaben) ein, um alle ausstehenden Freigaben und ihre Dateien dauerhaft zu entfernen. Dies kann nicht rückgängig gemacht werden.",
       "confirmMismatch": "Bestätigung stimmte nicht überein — Sie müssen DELETE in Großbuchstaben eingeben."
     },
     "expiredShares": {
-      "title": "{count, plural, one {1 abgelaufener Share} other {# abgelaufene Shares}}",
-      "notice": "Diese Shares sind abgelaufen und die Dateien sind noch auf dem Datenträger gespeichert. Um sie zu entfernen, wählen Sie im Aktionsmenü des Shares 'Löschung beantragen'."
+      "title": "{count, plural, one {1 abgelaufene Freigabe} other {# abgelaufene Freigaben}}",
+      "notice": "Diese Freigaben sind abgelaufen und die Dateien sind noch auf dem Datenträger gespeichert. Um sie zu entfernen, wählen Sie im Aktionsmenü der Freigabe 'Löschung beantragen'."
     },
     "provider": {
       "edit": "Bearbeiten",
@@ -643,7 +643,7 @@
         "downloads_in_period": "Downloads ({days} Tage)",
         "time_period": "Zeitspanne:",
         "title": "Aktivität herunterladen",
-        "top_shares": "Meist heruntergeladene Aktien",
+        "top_shares": "Meist heruntergeladene Freigaben",
         "unique_downloaders": "Einzigartige Downloader"
       },
       "error_loading": "Systemstatistiken konnten nicht geladen werden",
@@ -673,11 +673,11 @@
         "file_types_title": "Dateityp Verteilung",
         "guest_users_description": "Benutzer, die über umgekehrte Einladungen zur gemeinsamen Nutzung erstellt wurden.",
         "guest_users_title": "Gast-Benutzer",
-        "shares_description": "Übersicht über alle Aktien im System, einschließlich ihres aktuellen Status.",
+        "shares_description": "Übersicht über alle Freigaben im System, einschließlich ihres aktuellen Status.",
         "shares_title": "Statistik teilen",
         "storage_description": "Überwachen Sie die Festplattennutzung Ihres Servers und den von den Freigaben verbrauchten Speicherplatz.",
         "storage_title": "Überblick über die Speicherung",
-        "unique_downloaders_description": "Anzahl der eindeutigen IP-Adressen, die Aktien heruntergeladen haben.",
+        "unique_downloaders_description": "Anzahl der eindeutigen IP-Adressen, die Freigaben heruntergeladen haben.",
         "unique_downloaders_title": "Einzigartige Downloader",
         "users_description": "Überblick über die Benutzerkonten und deren Aktivitätsniveau.",
         "users_title": "Benutzer-Statistik",
@@ -694,11 +694,11 @@
       },
       "refresh": "Auffrischen",
       "shares": {
-        "active_shares": "Aktive Aktien",
+        "active_shares": "Aktive Freigaben",
         "deleted": "Gelöscht",
         "expired": "Abgelaufen",
         "last_7_days": "Letzte 7 Tage",
-        "per_share": "pro Aktie",
+        "per_share": "pro Freigabe",
         "protected": "Geschützt",
         "title": "Statistik teilen",
         "total_files": "Dateien insgesamt",
@@ -723,7 +723,7 @@
         "active": "Aktiv",
         "admins": "Admins",
         "guests": "Gäste",
-        "shares": "Aktien",
+        "shares": "Freigaben",
         "title": "Benutzer-Statistik",
         "top_users": "Aktivste Benutzer",
         "total_users": "Benutzer insgesamt",
@@ -734,8 +734,8 @@
       "pruneExpiredShares": "Abgelaufene geteilten Dateien sind zur Löschung vorgesehen und werden im Hintergrund verarbeitet.",
       "shareExpired": "Der Zeitraum zum Download der geteilten Dateien ist abgelaufen",
       "shareExtended": "Der Zeitraum zum Download der geteilten Dateien wurde verlängert",
-      "requestDeletion": "Share deletion requested",
-      "undoDeletion": "Share deletion request cancelled"
+      "requestDeletion": "Löschen der Freigabe angefragt",
+      "undoDeletion": "Anfrage zur Löschung der Freigabe zurückgezogen"
     },
     "system": {
       "allow_chunked_uploads": "Chunked-Upload-Modus zulassen",
@@ -834,7 +834,7 @@
       "pattern_token_uppercase": "Großbuchstabe (A-Z)",
       "provider_trust_warning": "Warnung: Vertrauen in Auth Provider ",
       "provider_trust_warning_description": "Stellen Sie sicher, dass Sie nur Authentifizierungsanbieter konfigurieren und aktivieren, denen Sie vertrauen. Authentifizierungsanbieter verfügen über erweiterte Zugriffsrechte auf Ihre Anwendungs- und Benutzerdaten. Das Hinzufügen von nicht vertrauenswürdigen oder gefährdeten Anbietern kann zu unbefugtem Zugriff, Datenverletzungen oder Kontoübernahmen führen.",
-      "reverse_shares": "Reverse-Aktien",
+      "reverse_shares": "Reverse-Freigaben",
       "select_auth_provider": "Wählen Sie einen Autorisierungsanbieter",
       "self_registration": "Selbstregistrierung",
       "self_registration_allow_any_domain": "Registrierung von jeder E-Mail-Domäne aus zulassen",
@@ -920,7 +920,7 @@
     },
     "title": {
       "about": "Über",
-      "allShares": "Alle Aktien",
+      "allShares": "Alle Freigaben",
       "branding": "Branding & Benutzeroberfläche",
       "cloudConnect": "Erugo Verbinden",
       "emailTemplates": "E-Mail-Vorlagen",
@@ -992,7 +992,7 @@
       "user_created_successfully": "Benutzer erfolgreich angelegt",
       "user_deleted_successfully": "Benutzer wurde erfolgreich gelöscht",
       "user_updated_successfully": "Benutzer erfolgreich aktualisiert",
-      "view_shares": "Aktien ansehen",
+      "view_shares": "Freigaben ansehen",
       "you": "Sie"
     }
   },
@@ -1049,7 +1049,7 @@
       "count": "{value, plural, one {{count} Datei} other {{count} Dateien}}",
       "including": "einschließlich:"
     },
-    "not_found": "Die von Ihnen gesuchte Aktie wurde nicht gefunden. Möglicherweise müssen Sie sich anmelden, um sie zu sehen.",
+    "not_found": "Die von Ihnen gesuchte Freigabe wurde nicht gefunden. Möglicherweise müssen Sie sich anmelden, um sie zu sehen.",
     "passwordNotProtected": "Öffnen Sie",
     "passwordProtected": "Passwort geschützt",
     "status": {
@@ -1066,7 +1066,7 @@
       "chunked": "Chunked-Loading-Modus",
       "direct": "Direkter Upload-Modus"
     },
-    "expiry_label": "Die Aktie verfällt am {value} {unit} (Änderung)",
+    "expiry_label": "Die Freigabe verfällt am {value} {unit} (Änderung)",
     "expiry_max_value": "Max: {value}",
     "expiry_too_long": "Die von Ihnen eingegebene Verfallszeit überschreitet die Höchstgrenze. Wir haben sie automatisch auf den längsten zulässigen Zeitraum angepasst.",
     "expiry_unit": {
